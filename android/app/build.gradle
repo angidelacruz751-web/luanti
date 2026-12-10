@@ -108,7 +108,9 @@ tasks.register("prepareAssets") {
 		copy {
 			from "${localeFolder}" into "${assetsFolder}/locale"
 		}
-
+        copy {
+            from "${projRoot}/games/mineclone2" into "${assetsFolder}/games/mineclone2"
+		}
 		file("${assetsFolder}/.nomedia").text = ""
 	}
 }
